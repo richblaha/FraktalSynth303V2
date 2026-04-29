@@ -1,4 +1,5 @@
 Builds/
-build/
 DerivedData/
-*.a
+*.xcuserdata
+*.DS_Store
+._*

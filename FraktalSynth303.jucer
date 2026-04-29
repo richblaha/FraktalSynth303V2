@@ -6,6 +6,7 @@
               version="1.3.0" companyCopyright="@2026 Richard Blaha" companyEmail="contact@richblaha.com">
   <MAINGROUP id="UJq4ss" name="FraktalSynth303">
     <GROUP id="{CACCE8CF-991D-182D-E8E1-50CBD806BC8D}" name="Source">
+      <FILE id="k90TSc" name="Arpeggiator.h" compile="0" resource="0" file="Source/Arpeggiator.h"/>
       <FILE id="cwptUt" name="PluginProcessor.cpp" compile="1" resource="0"
             file="Source/PluginProcessor.cpp"/>
       <FILE id="M984tX" name="PluginProcessor.h" compile="0" resource="0"
